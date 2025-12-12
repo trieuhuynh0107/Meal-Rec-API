@@ -6,9 +6,5 @@ venv/
 __pycache__/
 *.pyc
 
-# Bỏ qua file model nặng (Github giới hạn 100MB)
-*.pth
-data/*.pth
-
 # Bỏ qua file hệ thống
 .DS_Store
